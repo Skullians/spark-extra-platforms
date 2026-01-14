@@ -10,7 +10,7 @@ dependencies {
     implementation "me.lucko:spark-common:${project.baseVersion}-SNAPSHOT"
     implementation 'com.google.guava:guava:29.0-jre' // TODO: :(
     implementation 'org.slf4j:slf4j-nop:1.7.36' // TODO: :(
-    compileOnly(files("/Users/aaaaaaa/Dev/Hytale/Server/HytaleServer.jar")) // TODO: replace with Maven artifact
+    compileOnly(files("./libs/HytaleServer.jar")) // TODO: replace with Maven artifact
 }
 
 processResources {
